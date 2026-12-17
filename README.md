@@ -10,6 +10,14 @@ Practise inhibition, selective attention and switching between rules. Identify i
 
 This exercise is part of a modular cognitive training platform. It runs independently and integrates with [Cognitive Games for Odoo 18](https://github.com/domadordelvent/odoo-cognitive-games). It is not a clinical diagnostic instrument. No claim of clinical efficacy is made.
 
+## Video demonstration
+
+[![Watch Color Stroop and its Odoo 18 integration on YouTube](https://i.ytimg.com/vi/Ol1i234kZ3U/hqdefault.jpg)](https://youtu.be/Ol1i234kZ3U)
+
+[Watch the demo on YouTube](https://youtu.be/Ol1i234kZ3U) · Catalan · 2 min 45 s
+
+Follow a complete session, see how the Stroop interference cost is calculated and review the automatically recorded results in Odoo 18 Community.
+
 ## Quick start
 
 Import `project.godot` in Godot 4.7.2 and press **F5**. For a fresh checkout from a terminal, run the following commands in the repository root.
