@@ -1,0 +1,50 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://main.gd" id="1"]
+[ext_resource type="Script" path="res://overview.gd" id="2"]
+[node name="ColorStroop" type="CenterContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+[node name="Body" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+[node name="Overview" type="Control" parent="Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(736, 330)
+script = ExtResource("2")
+[node name="Options" type="HBoxContainer" parent="Body"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 14
+[node name="Level" type="OptionButton" parent="Body/Options"]
+custom_minimum_size = Vector2(232, 54)
+layout_mode = 2
+[node name="Language" type="OptionButton" parent="Body/Options"]
+custom_minimum_size = Vector2(232, 54)
+layout_mode = 2
+[node name="Action" type="Button" parent="Body/Options"]
+custom_minimum_size = Vector2(244, 54)
+layout_mode = 2
+[node name="Progress" type="ProgressBar" parent="Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(700, 6)
+show_percentage = false
+[node name="Cue" type="Label" parent="Body"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 24
+[node name="Stimulus" type="Label" parent="Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 120)
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 82
+[node name="Choices" type="GridContainer" parent="Body"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 12
+[node name="Summary" type="Label" parent="Body"]
+layout_mode = 2
+horizontal_alignment = 1

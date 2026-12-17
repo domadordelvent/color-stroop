@@ -1,0 +1,16 @@
+config_version=5
+[application]
+config/name="Color Stroop"
+config/version="1.0.0"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+[internationalization]
+locale/translations=PackedStringArray("res://i18n/messages.ca.translation","res://i18n/messages.es.translation","res://i18n/messages.en.translation")
+locale/fallback="ca"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.078,0.125,0.17,1)

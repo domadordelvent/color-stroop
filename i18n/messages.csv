@@ -1,0 +1,35 @@
+keys,ca,es,en
+EASY,Fàcil,Fácil,Easy
+NORMAL,Normal,Normal,Normal
+ADV,Avançat,Avanzado,Advanced
+RED,VERMELL,ROJO,RED
+BLUE,BLAU,AZUL,BLUE
+GREEN,VERD,VERDE,GREEN
+YELLOW,GROC,AMARILLO,YELLOW
+PURPLE,VIOLETA,VIOLETA,PURPLE
+ORANGE,TARONJA,NARANJA,ORANGE
+INK,Tria el color de la tinta,Elige el color de la tinta,Choose the ink color
+WORD,Tria el color que diu la paraula,Elige el color que indica la palabra,Choose the color named by the word
+GUIDE,Ignora el que diu la paraula i tria el color de la tinta.,Ignora lo que dice la palabra y elige el color de la tinta.,Ignore the word and choose the ink color.
+SWITCH,Alterna entre tinta i paraula seguint cada instrucció.,Alterna entre tinta y palabra siguiendo cada instrucción.,Switch between ink and word as instructed on each turn.
+TRAIN,Entrenament cognitiu,Entrenamiento cognitivo,Cognitive training
+START,Comença,Empezar,Start
+FINISH,Acaba i desa,Terminar y guardar,Finish and save
+RIGHT,Correcte,Correcto,Correct
+WRONG,Incorrecte,Incorrecto,Incorrect
+COUNTS,%d encerts   ·   %d errors   ·   %d punts,%d aciertos   ·   %d errores   ·   %d puntos,%d correct   ·   %d errors   ·   %d points
+END,Sessió acabada,Sesión terminada,Session complete
+TIME,Temps mitjà,Tiempo medio,Mean time
+SAVE_ERROR,No s’han pogut desar els resultats.,No se han podido guardar los resultados.,Could not save results.
+RETRY,Torna-ho a provar,Reintentar,Retry
+CLOSE,Tanca,Cerrar,Close
+EXAMPLE,Exemple,Ejemplo,Example
+INK_LABEL,Tinta,Tinta,Ink
+WORD_LABEL,Paraula,Palabra,Word
+HITS,Encerts,Aciertos,Correct
+MISSES,Errors,Errores,Errors
+SCORE,Punts,Puntos,Points
+ACCURACY,Precisió,Precisión,Accuracy
+DIFFICULTY,Dificultat,Dificultad,Difficulty
+LANGUAGE,Idioma,Idioma,Language
+TRIALS,Respostes,Respuestas,Responses
